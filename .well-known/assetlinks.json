@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.ecosenseai.app",
+        "sha256_cert_fingerprints": ["29:24:D5:EB:62:0B:19:6F:F7:96:15:CC:0D:10:5D:5D:48:4D:82:A8:DA:5D:83:3E:88:A1:0F:53:C1:37:CE:F6"]
+      }
+    }]
